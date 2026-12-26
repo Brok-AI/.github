@@ -30,6 +30,12 @@ A Persian-first AI desktop companion and coding assistant, designed to bring AI-
 
 Explore the repository for the latest roadmap, releases, documentation, and contribution opportunities.
 
+### [BrokiPedia](https://github.com/Brok-AI/BrokiPedia)
+
+An intelligent research platform designed to search, analyze, verify, and organize information from multiple sources.
+
+Explore the repository for the latest roadmap, releases, documentation, and contribution opportunities.
+
 ## Get Involved
 
 - Explore our [repositories](https://github.com/orgs/Brok-AI/repositories).
